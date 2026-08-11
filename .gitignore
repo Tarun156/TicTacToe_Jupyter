@@ -1,0 +1,29 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+.venv/
+venv/
+ENV/
+
+# Jupyter notebook artifacts
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Jupyter runtime and local config
+.jupyter/
+
+# IPython
+.ipython/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
